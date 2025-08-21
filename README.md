@@ -38,4 +38,4 @@ Avo is a simple and interactive chatbot built using **Google's Gemini API** and 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Adityakumar-304/
+git clone https://github.com/Adityakumar-304/Open_AI.git
